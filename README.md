@@ -31,18 +31,6 @@ Este proyecto está basado en el siguiente curso de YouTube:
   </a>
 </div>
 
-**O si preferís el embed completo:**
-
-```html
-<iframe width="560" height="315" 
-src="https://www.youtube.com/embed/ID9NZ88JeOE" 
-title="API REST en Go - Repository Pattern" 
-frameborder="0" 
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-allowfullscreen>
-</iframe>
-```
-
 [**🔗 Ver curso completo en YouTube**](https://youtu.be/ID9NZ88JeOE)
 
 ## 🏗️ Arquitectura del Proyecto
